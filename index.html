@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduSpark - عالم الإنجاز</title><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>✨ EduSpark</h1>
+    <p>خطوتك الصغيرة النهارده هي نجاحك بكرة</p>
+  </header>
+
+  <section class="welcome">
+    <h2>أهلاً بيك في عالم الإنجاز! 👋</h2>
+    <p>نظم وقتك، أنجز مهامك، واختبر معلوماتك.</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <h2 id="total">0</h2>
+      <p>كل المهام</p>
+    </div>
+    <div class="stat">
+      <h2 id="done">0</h2>
+      <p>مهام مكتملة</p>
+    </div>
+    <div class="stat">
+      <h2 id="progress">0%</h2>
+      <p>نسبة الإنجاز</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>📚 منظم المذاكرة</h2>
+    <input id="taskInput" placeholder="اكتبي مهمة المذاكرة">
+    <button onclick="addTask()">إضافة المهمة +</button>
+    <div id="taskList"></div>
+  </section>
+
+  <section class="panel">
+    <h2>⏱️ مؤقت التركيز</h2>
+    <div id="timer">25:00</div>
+    <button onclick="startTimer()">ابدأ</button>
+    <button onclick="pauseTimer()">إيقاف</button>
+    <button onclick="resetTimer()">إعادة</button>
+  </section>
+
+  <section class="panel">
+    <h2>🧠 اختبري نفسك</h2>
+    <p>ما اللغة المسؤولة عن إضافة التفاعل للموقع؟</p>
+    <button onclick="checkAnswer(false)">HTML</button>
+    <button onclick="checkAnswer(false)">CSS</button>
+    <button onclick="checkAnswer(true)">JavaScript</button>
+    <p id="result"></p>
+  </section>
+
+  <footer>
+    EduSpark © 2026 - اصنعي نجاحك بنفسك ✨
+  </footer>
+
+</div>
+
+</body>
+  </html>
+    
